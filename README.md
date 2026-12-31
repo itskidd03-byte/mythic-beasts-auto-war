@@ -19,6 +19,6 @@ npm run dev      # http://localhost:3000
 npm run build    # typecheck + production build in dist/
 ```
 
-Copy `.env.example` to `.env.local` and add your Supabase URL and publishable key to enable the online Arena locally. On GitHub, the same values are read from the repository Actions variables `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
+The public Supabase URL and publishable key for the online Arena are stored in `.env.production`, and Vite loads them for every production build. For local development, copy `.env.example` to `.env.local` and add the same two values.
 
 Pushes to `main` deploy the game to GitHub Pages with `.github/workflows/pages.yml`.
